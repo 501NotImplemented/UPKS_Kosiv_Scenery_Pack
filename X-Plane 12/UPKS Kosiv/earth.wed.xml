@@ -1450,7 +1450,7 @@
       <children/>
       <hierarchy name="Point 0/2" locked="0" hidden="0"/>
       <point latitude="48.308177739" longitude="25.134306184" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_ObjPlacement" id="349" parent_id="188">
       <children/>
@@ -1851,7 +1851,7 @@
       <children/>
       <hierarchy name="Point 0/6" locked="0" hidden="0"/>
       <point latitude="48.303496566" longitude="25.146977634" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_AirportNode" id="417" parent_id="400">
       <children/>
@@ -1885,7 +1885,7 @@
       <children/>
       <hierarchy name="Point 0/10" locked="0" hidden="0"/>
       <point latitude="48.306705443" longitude="25.142222240" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_AirportNode" id="421" parent_id="400">
       <children/>
@@ -3150,67 +3150,67 @@
       <children/>
       <hierarchy name="Point 0/0" locked="0" hidden="0"/>
       <point latitude="48.308121131" longitude="25.131777321" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="715" parent_id="713">
       <children/>
       <hierarchy name="Point 0/1" locked="0" hidden="0"/>
       <point latitude="48.307428186" longitude="25.133304951" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="717" parent_id="713">
       <children/>
       <hierarchy name="Point 0/3" locked="0" hidden="0"/>
       <point latitude="48.306308762" longitude="25.138652405" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="718" parent_id="713">
       <children/>
       <hierarchy name="Point 0/4" locked="0" hidden="0"/>
       <point latitude="48.305407534" longitude="25.140872403" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="719" parent_id="713">
       <children/>
       <hierarchy name="Point 0/5" locked="0" hidden="0"/>
       <point latitude="48.305650487" longitude="25.141653533" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="721" parent_id="713">
       <children/>
       <hierarchy name="Point 0/7" locked="0" hidden="0"/>
       <point latitude="48.302676448" longitude="25.148909556" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="722" parent_id="713">
       <children/>
       <hierarchy name="Point 0/8" locked="0" hidden="0"/>
       <point latitude="48.303531626" longitude="25.149808156" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="723" parent_id="713">
       <children/>
       <hierarchy name="Point 0/9" locked="0" hidden="0"/>
       <point latitude="48.305350363" longitude="25.145452422" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="725" parent_id="713">
       <children/>
       <hierarchy name="Point 0/11" locked="0" hidden="0"/>
       <point latitude="48.309617082" longitude="25.135366070" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="726" parent_id="713">
       <children/>
       <hierarchy name="Point 0/12" locked="0" hidden="0"/>
       <point latitude="48.309100070" longitude="25.134134667" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_FacadeNode" id="727" parent_id="713">
       <children/>
       <hierarchy name="Point 0/13" locked="0" hidden="0"/>
       <point latitude="48.308982037" longitude="25.133855868" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_ObjPlacement" id="733" parent_id="641">
       <children/>
@@ -3582,7 +3582,7 @@
       <children/>
       <hierarchy name="Point gate" locked="0" hidden="0"/>
       <point latitude="48.308951596" longitude="25.133782508" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <facade_node wall_type="Fence"/>
+      <facade_node wall_type="Wall 1"/>
     </object>
     <object class="WED_Windsock" id="815" parent_id="370">
       <children/>
