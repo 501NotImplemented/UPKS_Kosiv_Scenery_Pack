@@ -24,6 +24,19 @@ The airfield lies between Kosiv, Smodna and Cherhanivka.
 
 Sources, in Ukrainian: [huculia.info](https://huculia.info/place/airport-kosiv-cherhanivka/) (history), [rdzs.org](https://rdzs.org/nediyuchyj-aerodrom-v-kosovi-ta-litaky-an-2/) and [Espreso](https://zahid.espreso.tv/lvivskiy-diger-pokazav-nediyuchiy-aerodrom-u-kosovi) (2022), [kosivart.com](https://kosivart.com/index.cfm/fuseaction/photo_folklore.carpathian-biker-4/i/5/) (festival), [velokosiv.if.ua](https://velokosiv.if.ua/2020/09/20/5894/) (photographs).
 
+## Screenshots
+
+![Airfield from the air: runway 12, the aircraft on the apron and the hangar](docs/overview.jpg)
+
+| | |
+|---|---|
+| ![White An-2 with a blue stripe on the apron](docs/yavson.jpg) | ![Yellow An-2 without wings, with the stacked wings beside it](docs/yellow.jpg) |
+| ![Yellow wings stacked on old tyres](docs/wings.jpg) | ![Grey An-2 on the grass island](docs/grey.jpg) |
+| ![Two white An-2s with navy stripes by the hangar](docs/navy.jpg) | ![Arched metal hangar with closed sliding doors](docs/hangar.jpg) |
+| ![White gate and fence with the apron behind them](docs/gate.jpg) | ![Threshold of runway 12](docs/runway.jpg) |
+
+The ground imagery and the more distant buildings and forests come from other add-ons.
+
 ## In the scenery
 
 - **White An-2 "ЯВСОН"** on the apron, with its blue stripe, red wingtips and green emblem
@@ -42,6 +55,7 @@ What is estimated or assumed:
 - On the grey aircraft the registration is readable only as "UR - 4…", so the rest is left out.
 - The perimeter fence follows the X-Plane Gateway layout. Photographs show only the part by the gate.
 - The position of the windsock is approximate.
+- The stacked wings lie at the very edge of the apron. In the photograph they lie on the soil just beside it.
 
 ## Install
 
