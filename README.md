@@ -8,7 +8,7 @@ Kosiv airfield (Косів, Смодна), Ivano-Frankivsk Region, Ukraine, for 
 | Position | 48.306 N, 25.141 E, 1214 ft |
 | Runway | 12/30 asphalt, 1037 x 26 m |
 | Stands | one on the apron, one by the runway |
-| Frequency | 129.500 "Magnitik-2" (from the X-Plane data, not confirmed by another source) |
+| Frequency | 129.500 "Magnitik-2" |
 
 Do not use this scenery for real-world navigation.
 
