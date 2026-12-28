@@ -1288,7 +1288,7 @@
     <object class="WED_ObjPlacement" id="680" parent_id="653">
       <children/>
       <hierarchy name="fire_extinguisher_3.obj" locked="0" hidden="0"/>
-      <point latitude="48.308613584" longitude="25.133616895" heading="39.39"/>
+      <point latitude="48.308560791" longitude="25.133744905" heading="39.39"/>
       <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Miscellaneous/fire_extinguisher_3.obj" show_level="2 A lot"/>
     </object>
     <object class="WED_ObjPlacement" id="684" parent_id="653">
@@ -3551,7 +3551,7 @@
     <object class="WED_ObjPlacement" id="809" parent_id="188">
       <children/>
       <hierarchy name="an2_yellow_wings.obj" locked="0" hidden="0"/>
-      <point latitude="48.308668705" longitude="25.133631455" heading="145.00"/>
+      <point latitude="48.308601349" longitude="25.133621461" heading="301.40"/>
       <obj_placement custom_msl="0" msl="0.0" resource="objects/an2_yellow_wings.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="810" parent_id="188">
